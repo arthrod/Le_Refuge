@@ -20,7 +20,7 @@ plotly>=5.1.0            # Déjà dans requirements.txt
 seaborn>=0.13.0          # Visualisations statistiques avancées
 
 # Machine Learning Integration
-torch>=2.0.0             # Déjà dans requirements.txt
+torch>=2.8.0             # Déjà dans requirements.txt
 tensorflow-quantum==0.8.0 # TensorFlow pour quantum
 scikit-learn>=1.3.0      # ML classique
 
