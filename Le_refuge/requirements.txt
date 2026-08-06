@@ -65,7 +65,7 @@ passlib[bcrypt]==1.7.4
 email-validator==2.1.0.post1
 
 # Intelligence artificielle
-torch>=2.0.0
+torch>=2.8.0
 tqdm>=4.62.0
 
 # Simulation de conscience
